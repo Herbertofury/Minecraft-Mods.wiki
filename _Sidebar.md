@@ -1,0 +1,20 @@
+[Minecraft Mods](Minecraft-Mods)
+
+- [Favorites](Favorites)
+- [Weapon research](Weapon-Research)
+
+- [Building and Decoration](Building-and-Decoration)
+- [Creatures and Companions](Creatures-and-Companions)
+- [Engineering and Vehicles](Engineering-and-Vehicles)
+- [Farming and Survival](Farming-and-Survival)
+- [Interface and Accessibility](Interface-and-Accessibility)
+- [Magic and Progression](Magic-and-Progression)
+- [Multiplayer and Servers](Multiplayer-and-Servers)
+- [Performance and Stability](Performance-and-Stability)
+- [Storage and Logistics](Storage-and-Logistics)
+- [Tools and Development](Tools-and-Development)
+- [Visuals and Resource Packs](Visuals-and-Resource-Packs)
+- [Weapons and Combat](Weapons-and-Combat)
+- [Worlds and Exploration](Worlds-and-Exploration)
+
+- [Research and verification](Research-and-Verification)
