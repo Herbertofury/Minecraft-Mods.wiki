@@ -1,6 +1,6 @@
 [Minecraft Mods](Minecraft-Mods)
 
-- [Favorites](Favorites)
+- [Favorites](Favorites) · [Forever World Collection](Forever-World-Collection)
 - [Weapon research](Weapon-Research)
 
 - [Building and Decoration](Building-and-Decoration)
