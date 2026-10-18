@@ -4,7 +4,7 @@
 
 A content-organized home for mod discovery, comparison, compatibility notes and actual-file research.
 
-**[Open the searchable catalogue](https://herbertofury.github.io/Minecraft-Mods/)** · [Favorites](Favorites) · [Weapons and Combat](Weapons-and-Combat) · [Research and verification](Research-and-Verification)
+**[Open the searchable catalogue](https://herbertofury.github.io/Minecraft-Mods/)** · [Favorites](Favorites) · [Forever World Collection](Forever-World-Collection) · [Weapons and Combat](Weapons-and-Combat) · [Research and verification](Research-and-Verification)
 
 ## Browse by what you want to do
 
@@ -28,7 +28,7 @@ A content-organized home for mod discovery, comparison, compatibility notes and 
 - **[Punchy!](Punchy)** — first-person animation, held items and interrupted-motion blending.
 - **[Grassier Grass](Grassier-Grass)** — foliage density, wind, plant rendering and shader interactions.
 
-These three are explicitly marked favorites in the imported catalogue. Other recommended entries are not silently promoted to personal favorites.
+These three are explicitly marked favorites in the imported catalogue. The owner’s broader favorite ecosystems are now tracked in the [Forever World Collection](Forever-World-Collection).
 
 ## For Advent of Ascension development
 
