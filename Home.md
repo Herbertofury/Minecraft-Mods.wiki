@@ -8,19 +8,19 @@ A content-organized home for mod discovery, comparison, compatibility notes and 
 
 ## Browse by what you want to do
 
-- **[Building and Decoration](Building-and-Decoration)** — 50 imported project/feature records; overlapping categories.
-- **[Creatures and Companions](Creatures-and-Companions)** — 218 imported project/feature records; overlapping categories.
-- **[Engineering and Vehicles](Engineering-and-Vehicles)** — 185 imported project/feature records; overlapping categories.
-- **[Farming and Survival](Farming-and-Survival)** — 91 imported project/feature records; overlapping categories.
-- **[Interface and Accessibility](Interface-and-Accessibility)** — 84 imported project/feature records; overlapping categories.
-- **[Magic and Progression](Magic-and-Progression)** — 169 imported project/feature records; overlapping categories.
-- **[Multiplayer and Servers](Multiplayer-and-Servers)** — 416 imported project/feature records; overlapping categories.
-- **[Performance and Stability](Performance-and-Stability)** — 210 imported project/feature records; overlapping categories.
-- **[Storage and Logistics](Storage-and-Logistics)** — 103 imported project/feature records; overlapping categories.
-- **[Tools and Development](Tools-and-Development)** — 167 imported project/feature records; overlapping categories.
-- **[Visuals and Resource Packs](Visuals-and-Resource-Packs)** — 198 imported project/feature records; overlapping categories.
-- **[Weapons and Combat](Weapons-and-Combat)** — 404 imported project/feature records; overlapping categories.
-- **[Worlds and Exploration](Worlds-and-Exploration)** — 172 imported project/feature records; overlapping categories.
+- **[Building and Decoration](Building-and-Decoration)** — 37 project/feature/target entries; overlapping categories.
+- **[Creatures and Companions](Creatures-and-Companions)** — 217 project/feature/target entries; overlapping categories.
+- **[Engineering and Vehicles](Engineering-and-Vehicles)** — 199 project/feature/target entries; overlapping categories.
+- **[Farming and Survival](Farming-and-Survival)** — 54 project/feature/target entries; overlapping categories.
+- **[Interface and Accessibility](Interface-and-Accessibility)** — 80 project/feature/target entries; overlapping categories.
+- **[Magic and Progression](Magic-and-Progression)** — 139 project/feature/target entries; overlapping categories.
+- **[Multiplayer and Servers](Multiplayer-and-Servers)** — 81 project/feature/target entries; overlapping categories.
+- **[Performance and Stability](Performance-and-Stability)** — 134 project/feature/target entries; overlapping categories.
+- **[Storage and Logistics](Storage-and-Logistics)** — 88 project/feature/target entries; overlapping categories.
+- **[Tools and Development](Tools-and-Development)** — 140 project/feature/target entries; overlapping categories.
+- **[Visuals and Resource Packs](Visuals-and-Resource-Packs)** — 216 project/feature/target entries; overlapping categories.
+- **[Weapons and Combat](Weapons-and-Combat)** — 332 project/feature/target entries; overlapping categories.
+- **[Worlds and Exploration](Worlds-and-Exploration)** — 150 project/feature/target entries; overlapping categories.
 
 ## Favorite deep dives
 
@@ -39,3 +39,5 @@ These three are explicitly marked favorites in the imported catalogue. The owner
 The first import contains **1,593 source records**, reconciled into **1,497 research entries**. 96 repeated source rows were merged by exact project routes while preserving their notes. 306 entries are discovery routes rather than confirmed installable mods. This is not a count of unique, tested mods.
 
 Two source catalogues are imported. The remaining indexed collections, unique update notes, HTML and Google Docs are still being reconciled. Original files remain intact. Version claims copied from a source are distinguished from newly checked official releases and native testing.
+
+The expanded Forever World roster brings the live catalogue to **1,523 research entries and 42 favorites**, including 39 owner-selected target observations. Targets without a resolved release route remain visibly labeled compatibility targets.
