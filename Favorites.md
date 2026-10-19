@@ -21,3 +21,25 @@ Favorite status is a preference, not a compatibility or performance guarantee. T
 - **Dimensions:** The Twilight Forest, The Aether, Blue Skies, The Bumblezone, The Undergarden, The Midnight, The Betweenlands, Ad Astra, Dimensional Doors, Eternal Starlight, AbyssalCraft, Atum, DivineRPG, Eternal Tales, Aerial Hell, Deeper and Darker, The Lost Cities, RFTools Dimensions, Tropicraft.
 
 The original Physics Mod, Punchy! and Grassier Grass favorites remain. Version-specific targets and optional bridges are not blanket compatibility claims. The searchable catalogue’s Favorites filter includes this expanded roster. Existing source notes remain preserved separately from this preference.
+
+## Starred collection, organized by purpose
+
+The current consolidated catalogue has **277 catalogued favorites**. This includes all 42 earlier favorites plus resolved entries marked with a star in the imported collection. A source star records a preference from that source; it does not certify compatibility, confirm a new owner instruction or automatically add a project to the explicit Forever World target list.
+
+| Purpose | Starred entries | Browse |
+|---|---:|---|
+| Building and Decoration | 16 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Building+and+Decoration) |
+| Creatures and Companions | 52 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Creatures+and+Companions) |
+| Engineering and Vehicles | 37 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Engineering+and+Vehicles) |
+| Farming and Survival | 27 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Farming+and+Survival) |
+| Interface and Accessibility | 49 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Interface+and+Accessibility) |
+| Magic and Progression | 90 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Magic+and+Progression) |
+| Multiplayer and Servers | 6 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Multiplayer+and+Servers) |
+| Performance and Stability | 7 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Performance+and+Stability) |
+| Storage and Logistics | 8 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Storage+and+Logistics) |
+| Tools and Development | 27 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Tools+and+Development) |
+| Visuals and Resource Packs | 25 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Visuals+and+Resource+Packs) |
+| Weapons and Combat | 47 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Weapons+and+Combat) |
+| Worlds and Exploration | 88 | [Open favorites](https://herbertofury.github.io/Minecraft-Mods/?favorites=1&category=Worlds+and+Exploration) |
+
+Entries can belong to several purposes, so category counts overlap. [Import receipt](https://github.com/Herbertofury/Minecraft-Mods/blob/main/docs/musthave-import-receipt.json) · [Unresolved source identities](https://github.com/Herbertofury/Minecraft-Mods/blob/main/docs/musthave-pending-identities.json). The 154 unresolved observations remain preserved without guessed project identities.
